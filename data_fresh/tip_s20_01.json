@@ -1,0 +1,13 @@
+{
+ "case": {
+  "probe": "AC160",
+  "profile": "blazed",
+  "scan_size": 5e-07,
+  "tip_radius": 8e-09,
+  "half_angle": 10.0,
+  "tip_shape": "sphere",
+  "points": 128
+ },
+ "run": "20261217-214715-1ab79c",
+ "probe_seen": "AC160"
+}

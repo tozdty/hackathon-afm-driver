@@ -1,0 +1,4 @@
+# Development only (training and plots); the submitted scripts need only requirements.txt
+-r requirements.txt
+scikit-learn
+pytest

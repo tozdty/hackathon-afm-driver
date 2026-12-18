@@ -1,0 +1,35 @@
+# Project metadata and dependencies in the standard Python format (read by pip and by GitHub's dependency graph).
+# The usual way to install is still `pip install -r requirements.txt`; this file lists the same packages.
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "afm-digital-twin-hackathon"
+version = "1.0.0"
+description = "Microscopy Hackathon 3, Challenge 3.1: optimizing AC mode imaging with the AFM digital twin"
+readme = "README.md"
+requires-python = ">=3.9"
+authors = [
+    { name = "tozdty" },
+    { name = "Claude (AI assistant by Anthropic)" },
+]
+dependencies = [          # run time: what the five scripts need
+    "requests",
+    "numpy",
+    "scipy",
+]
+
+[project.optional-dependencies]
+dev = [                   # development only: offline training (harness/train_model.py) and unit tests
+    "scikit-learn",
+    "pytest",
+]
+
+[tool.setuptools]
+packages = ["afmkit"]
+py-modules = ["afm_client", "run", "p1_best_image", "p2_repulsive_low_force", "p3_fast_attractive",
+              "p4_gain_tuner", "p5_tip_estimation"]
+
+[tool.setuptools.package-data]
+afmkit = ["*.json"]

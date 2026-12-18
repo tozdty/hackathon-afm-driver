@@ -1,0 +1,13 @@
+{
+ "case": {
+  "probe": "AC160",
+  "profile": "stiff/soft",
+  "scan_size": 5e-07,
+  "tip_radius": 1.2000000000000002e-08,
+  "half_angle": 15.0,
+  "tip_shape": "sphere",
+  "points": 128
+ },
+ "run": "20261217-115845-40d9b0",
+ "probe_seen": "AC160"
+}

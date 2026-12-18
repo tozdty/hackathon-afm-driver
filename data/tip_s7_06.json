@@ -1,0 +1,13 @@
+{
+ "case": {
+  "probe": "AC160",
+  "profile": "TipCheck",
+  "scan_size": 2e-06,
+  "tip_radius": 1.6e-08,
+  "half_angle": 10.0,
+  "tip_shape": "sphere",
+  "points": 128
+ },
+ "run": "20261217-112724-bfbfec",
+ "probe_seen": "AC160"
+}

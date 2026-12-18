@@ -1,0 +1,13 @@
+{
+ "case": {
+  "probe": "AC240",
+  "profile": "lamellar",
+  "scan_size": 5e-07,
+  "tip_radius": 2.5000000000000002e-08,
+  "half_angle": 15.0,
+  "tip_shape": "punch",
+  "points": 128
+ },
+ "run": "20261217-105937-7fd227",
+ "probe_seen": "AC240"
+}

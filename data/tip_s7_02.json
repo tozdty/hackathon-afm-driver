@@ -1,0 +1,13 @@
+{
+ "case": {
+  "probe": "AC240",
+  "profile": "sinusoidal",
+  "scan_size": 2e-07,
+  "tip_radius": 2.5000000000000002e-08,
+  "half_angle": 10.0,
+  "tip_shape": "sphere",
+  "points": 256
+ },
+ "run": "20261217-104702-acb40f",
+ "probe_seen": "AC240"
+}

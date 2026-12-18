@@ -1,0 +1,13 @@
+{
+ "case": {
+  "probe": "AC240",
+  "profile": "TipCheck",
+  "scan_size": 1e-06,
+  "tip_radius": 1.2000000000000002e-08,
+  "half_angle": 25.0,
+  "tip_shape": "punch",
+  "points": 128
+ },
+ "run": "20261217-212034-545145",
+ "probe_seen": "AC240"
+}

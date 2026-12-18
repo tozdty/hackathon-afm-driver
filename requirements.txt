@@ -1,0 +1,5 @@
+# Needed by afm_client.py and every script
+requests
+numpy
+# Used by the shared toolkit (afmkit): scipy for the tip reconstruction fit and image filters
+scipy

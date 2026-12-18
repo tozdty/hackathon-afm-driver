@@ -1,0 +1,23 @@
+# Secrets: never commit keys, tokens or twin credentials
+.env
+*.env
+secrets*
+*token*
+*credentials*
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# Large run outputs (keep summaries, not raw data)
+results/**/*.h5
+results/**/*.csv
+!results/**/summary*.csv
+
+# Script logbooks (keep the harness tables)
+results/*/
+build/
+*.egg-info/

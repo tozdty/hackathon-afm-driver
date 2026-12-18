@@ -1,0 +1,13 @@
+{
+ "case": {
+  "probe": "AC240",
+  "profile": "stiff/soft",
+  "scan_size": 2e-06,
+  "tip_radius": 2.5000000000000002e-08,
+  "half_angle": 30.0,
+  "tip_shape": "punch",
+  "points": 128
+ },
+ "run": "20261217-123756-a9beaf",
+ "probe_seen": "AC240"
+}
