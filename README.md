@@ -50,14 +50,27 @@ Every script prints its result as JSON and writes a logbook to `results/<script>
 
 Step-by-step details: [docs/how-it-works.md](docs/how-it-works.md).
 
-## Limits
+## What it can and can't do
 
-* Stiff probes rarely image in the attractive regime under 10 nN on the twin: the AC160 needs about 11 nN or more for #3,
-  and the AC55 has no attractive point under 10 nN in our data. #3 reports `force_limit_expected_met: false` when it
-  expects to miss.
-* On stiff/soft with the AC160 a few isolated pixels spike to hundreds of nN that the force estimate does not see.
-* #2 needs a large free amplitude on stiff/soft and TipCheck with the AC240 before every pixel is repulsive, and so 83-152 nN.
-* The #3 fidelity threshold was never published, so "good enough" is our own guess.
+**It can:**
+
+* Run unattended on any of the twin's samples, probes and scan sizes, choosing every setting except the scan size and
+  reading only the channels a real AFM records.
+* Keep the force under 10 nN without reading MaxForce, by checking settings against a measured force table before use
+  and estimating force line by line while scanning.
+* Say when it expects to miss the force limit: #3 reports `force_limit_expected_met: false` instead of hiding it.
+* Set its own fidelity target for #3. The organizers never published a threshold, so #3 accepts the fastest rate whose
+  trace-retrace difference stays within 1.6x the slow (1 Hz) scan's, plus a learned Height-vs-Truth error guard.
+  `--tr-factor` changes the 1.6 (smaller = safer image, slower scan).
+
+**It can't:**
+
+* Image in the attractive regime under 10 nN with stiff probes. The AC160 needs about 11 nN or more for #3, and the
+  AC55 has no attractive point under 10 nN in our data. #3 still scans and flags the miss.
+* Catch single-pixel force spikes. On stiff/soft with the AC160, a few isolated pixels reach hundreds of nN that the
+  line-by-line force estimate does not see.
+* Reach low force for #2 on stiff/soft and TipCheck with the AC240. Making every pixel repulsive there needs a large
+  free amplitude, which means 83-152 nN.
 
 Full results, the first-round tables and what is still unverified: [docs/results.md](docs/results.md). Everything
 tried, kept or dropped, with numbers: [docs/experiments.md](docs/experiments.md).
