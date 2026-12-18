@@ -86,10 +86,16 @@ tried, kept or dropped, with numbers: [docs/experiments.md](docs/experiments.md)
 | `harness/` | Development only: test harness that plays the judge, data collection, training (`train_model.py`), evaluations |
 | `tests/` | Unit tests (`python -m pytest -q tests`, no twin needed) |
 | `data/`, `data_fresh/` | Training scans, and a fresh judging-style test set never used for training |
-| `docs/` | [How it works](docs/how-it-works.md), [results and limits](docs/results.md), [experiments log](docs/experiments.md) |
+| `docs/` | [How it works](docs/how-it-works.md), [results and limits](docs/results.md), [experiments log](docs/experiments.md), [acknowledgements and references](docs/references.md) |
 | `notebooks/run_on_colab.ipynb` | Runs the scripts on Google Colab |
 | `requirements.txt`, `requirements-dev.txt` | Run-time packages (requests, numpy, scipy); development extras (scikit-learn, pytest) |
 | `pyproject.toml` | The same dependencies in the standard Python format (`pip install .`, or `pip install .[dev]` for the extras) |
+
+## Acknowledgements
+
+The AFM digital twin and `afm_client.py` are by Oxford Instruments Asylum Research. No external datasets or
+pretrained models are used: everything learned was fitted on our own twin runs. Papers, methods and package
+licenses: [docs/references.md](docs/references.md).
 
 ## Contributors
 
