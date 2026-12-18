@@ -97,6 +97,8 @@ The AFM digital twin and `afm_client.py` are by Oxford Instruments Asylum Resear
 pretrained models are used: everything learned was fitted on our own twin runs. Papers, methods and package
 licenses: [docs/references.md](docs/references.md).
 
+License: [MIT](LICENSE), except `afm_client.py`, which belongs to the organizers.
+
 ## Contributors
 
 * **[tozdty](https://github.com/tozdty)**: author. Set the goals, made the design decisions, and reviewed and

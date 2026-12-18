@@ -8,7 +8,7 @@ against the paper, it says so.
 * **The AFM digital twin and `afm_client.py`**: by Oxford Instruments Asylum Research, for Challenge 3.1 of
   [Microscopy Hackathon 3](https://kaliningroup.github.io/mic_hackathon_3/). `afm_client.py` is included unchanged
   so the scripts run as handed in. The twin's guide and API documents were the main source for its settings and
-  behaviour.
+  behaviour. These belong to the organizers and are **not** covered by this repository's MIT license.
 
 ## Data and models
 
@@ -16,9 +16,12 @@ against the paper, it says so.
   `afmkit/force_gp.json`, the force tables in `afmkit/config.py`) was fitted by us on runs we made on the twin
   (`data/`, `data_fresh/`, `results/`, collected with `harness/`). The simulation-only channels (Truth, MaxForce)
   were used only for this offline training, never at run time.
-* afMLevel and SPIDER were looked at but are not used or installed (afMLevel downloads pretrained models). Only the
-  idea of measuring the sideways shift between trace and retrace was taken from SPIDER, written from scratch in
-  `metrics.spider_shift`. *No code was copied; the exact SPIDER citation was not recorded.*
+* [SPIDER](https://github.com/psichen/SPIDER) and [afMLevel](https://github.com/mayatek1/afMlevel) were looked at but
+  are not used or installed (both need PyTorch; afMLevel downloads pretrained models). Only one idea was taken from
+  SPIDER: measuring how far the retrace is shifted sideways from the trace. `metrics.spider_shift` is our own code
+  (a direct cross-correlation with a parabola peak), not copied from SPIDER. SPIDER: S. Pan and S. Scheuring,
+  "Self-supervised denoising and restoration method for atomic force microscopy", *Nature Communications* (2026);
+  code under the Apache License 2.0.
 
 ## Methods from the literature
 
@@ -44,6 +47,11 @@ against the paper, it says so.
 | [SciPy](https://scipy.org) | run time (tip reconstruction, fits) | BSD 3-Clause |
 | [scikit-learn](https://scikit-learn.org) | offline training only (`harness/train_model.py`) | BSD 3-Clause |
 | [pytest](https://pytest.org) | tests only | MIT |
+
+## License
+
+Our code is under the [MIT License](../LICENSE), copyright 2026 tozdty. `afm_client.py` (organizers' code) is
+excluded.
 
 ## AI assistance
 
