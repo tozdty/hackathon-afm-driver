@@ -2,7 +2,7 @@
 
 [![Built with Claude](https://img.shields.io/badge/Built%20with-Claude-D97757)](https://claude.ai)
 
-Optimizing AC mode (tapping) imaging with the Oxford Instruments Asylum Research AFM digital twin.
+Optimizing AC mode (tapping) imaging with the Oxford Instruments Asylum Research AFM digital twin, for [Microscopy Hackathon 3](https://kaliningroup.github.io/mic_hackathon_3/) (Dec 15–17, 2026).
 
 Five scripts, one per problem, each work like an "auto" button on a real AFM: start it, it tunes the probe, recognises
 the sample, tries settings line by line on a held scan, runs the final image and reports. They work blind: they read
