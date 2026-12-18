@@ -56,9 +56,9 @@ Step-by-step details: [docs/how-it-works.md](docs/how-it-works.md).
 
 * Run unattended on any of the twin's samples, probes and scan sizes, choosing every setting except the scan size and
   reading only the channels a real AFM records.
-* Keep the force under 10 nN without reading MaxForce, by checking settings against a measured force table before use
-  and estimating force line by line while scanning.
-* Say when it expects to miss the force limit: #3 reports `force_limit_expected_met: false` instead of hiding it.
+* Aim to keep the force under 10 nN without reading MaxForce, by checking settings against a measured force table
+  before use and estimating force line by line while scanning, and report when it expects to miss: #3 gives
+  `force_limit_expected_met: false` instead of hiding it.
 * Set its own fidelity target for #3. The organizers never published a threshold, so #3 accepts the fastest rate whose
   trace-retrace difference stays within 1.6x the slow (1 Hz) scan's, plus a learned Height-vs-Truth error guard.
   `--tr-factor` changes the 1.6 (smaller = safer image, slower scan).
